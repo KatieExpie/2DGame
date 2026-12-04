@@ -1,7 +1,9 @@
 package com.katiexpi;
 
+import com.katiexpi.graphics.Window;
+
 public class Main {
     static void main() {
-        System.out.println("Hello world");
+        Window window = new Window("Game", 1280, 720);
     }
 }
