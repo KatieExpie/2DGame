@@ -1,1 +1,3 @@
 rootProject.name = "2DGame"
+
+include("TestGame")
